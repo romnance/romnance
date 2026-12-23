@@ -1,5 +1,5 @@
 ### Hi there 👋
-Software engineer based in Stockholm. Currently learning how to help AI go well 🌱<br>
+I'm a software engineer based in Stockholm. Currently learning how to help AI go well 🌱<br>
 I build products at [Relex Solutions](https://www.relexsolutions.com/) 🔭<br>
 <br>
 🎲 Now: [Roll for Humanity](https://romnance.github.io/roll-for-humanity/), a dice game about how advanced AI could go wrong ([code](https://github.com/romnance/roll-for-humanity))<br>
