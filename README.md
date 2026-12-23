@@ -1,10 +1,12 @@
 ### Hi there 👋
-I'm a web developer based in Stockholm 🌱<br>
-Currently working as a software engineer at [Relex Solutions](https://www.relexsolutions.com/) 🔭<br>
-In my free time busy with 🔮 [thefool.app](https://thefool.app/) <br>
-Version 2.0 is published 📅<br>
+Software engineer based in Stockholm. Currently learning how to help AI go well 🌱<br>
+I build products at [Relex Solutions](https://www.relexsolutions.com/) 🔭<br>
 <br>
-Building [HIDE](https://github.com/hide-org) ⚡⚡⚡ – an AI-powered tool streamlining software development <br>
+🎲 Now: [Roll for Humanity](https://romnance.github.io/roll-for-humanity/), a dice game about how advanced AI could go wrong ([code](https://github.com/romnance/roll-for-humanity))<br>
+<br>
+Earlier side projects, no longer active:<br>
+🔮 [thefool.app](https://thefool.app/)<br>
+⚡ [HIDE](https://github.com/hide-org), an AI-powered tool for streamlining software development<br>
 
 <img src="https://www.tommoody.us/images/dec10/dumpfm-tommoody-mirrrroring_mac_ocean_bw.gif" alt="old mac with the ocean on the screen" width="340px" />
 <!--
